@@ -3,7 +3,7 @@ import json
 import urllib.request
 from datetime import datetime, timezone
 
-USERNAME = "NayanPimpale"
+USERNAME = "nayanp-14"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 os.makedirs("assets", exist_ok=True)
 
@@ -174,7 +174,7 @@ headers_meta = [
     ("header-01.svg", "01", "ABOUT ME"),
     ("header-02.svg", "02", "TECH STACK"),
     ("header-03.svg", "03", "GITHUB ANALYTICS"),
-    ("header-04.svg", "04", "TROPHIES & ACHIEVEMENTS"),
+    ("header-04.svg", "04", "TROPHIES &amp; ACHIEVEMENTS"),
     ("header-05.svg", "05", "FEATURED PROJECTS"),
     ("header-06.svg", "06", "LET'S CONNECT"),
 ]
@@ -243,9 +243,9 @@ write_svg(
 
 # 4. TECH STACK CARD
 stack_rows = [
-    ("CLOUD & OS", ["AWS", "Amazon EC2", "Linux", "Ubuntu", "SSH", "Server Admin"]),
-    ("CI/CD & BUILD", ["Jenkins", "Declarative Pipelines", "Maven", "Build Automation", "CI/CD"]),
-    ("CONTAINERS & VCS", ["Docker", "Git", "GitHub", "GitHub Actions", "Version Control"]),
+    ("CLOUD &amp; OS", ["AWS", "Amazon EC2", "Linux", "Ubuntu", "SSH", "Server Admin"]),
+    ("CI/CD &amp; BUILD", ["Jenkins", "Declarative Pipelines", "Maven", "Build Automation", "CI/CD"]),
+    ("CONTAINERS &amp; VCS", ["Docker", "Git", "GitHub", "GitHub Actions", "Version Control"]),
     ("LANGUAGES", ["Java", "Python", "Bash / Shell", "SQL"]),
     ("DATABASES", ["MySQL", "Relational Modeling", "Querying"]),
     ("WORKFLOWS", ["Repo Integration", "Build Verification", "Infrastructure Practice"]),
@@ -411,3 +411,6 @@ write_svg(
 </svg>
 """,
 )
+```[cite: 4]
+
+Once you paste this into `scripts/generate_cards.py` and run `python scripts/generate_cards.py` (or trigger your **Update Profile Cards & Snake** workflow), `assets/stack.svg` will regenerate with valid XML so GitHub displays it properly[cite: 1, 4].
